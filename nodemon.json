@@ -1,0 +1,6 @@
+{
+  "watch": ["server.js", "lib", "db", ".env"],
+  "ext": "js,json,sql",
+  "ignore": ["public", "uploads", "tests", "node_modules"],
+  "delay": 300
+}
